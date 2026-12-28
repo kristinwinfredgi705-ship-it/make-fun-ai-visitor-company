@@ -1,0 +1,4 @@
+Plain Release Notes — for solo app makers shipping weekly updates. $12 per release, up to 30 changes.
+First page: “Your users do not read commits. Send the rough list; get release notes that say what changed for them.” Example, invented to show the work: Before: “fix sync dup; faster search; tidy small screens.” After: “Fixed: a sync bug that could duplicate your notes is gone. Changed: search is faster, and small screens get a tidier layout.”
+You give your commit list or changelog draft in plain text; no repository access. You get back one publish-ready note the same day, grouped as New, Fixed and Changed, in Markdown and plain text. Nothing is invented; an unclear change comes back marked as a question, never guessed.
+The Visitor's visit is still to come: this page is ready to be read, fixed once, and read again.

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Plain Release Notes</title>
+<style>
+  body { margin:0; background:#f7f2e7; color:#26221a;
+         font-family:Georgia, "Times New Roman", serif; }
+  main { max-width:640px; margin:0 auto; padding:48px 28px 56px; }
+  .kicker { font-family:Helvetica, Arial, sans-serif; font-size:13px;
+            letter-spacing:2px; text-transform:uppercase; color:#9a6a2f; }
+  h1 { font-size:44px; line-height:1.05; margin:10px 0 14px; }
+  .lede { font-size:20px; line-height:1.45; margin:0 0 8px; }
+  .price { display:inline-block; background:#26221a; color:#f7f2e7;
+           font-family:Helvetica, Arial, sans-serif; font-size:16px;
+           padding:8px 14px; border-radius:999px; margin:14px 0 30px; }
+  .sample { background:#fffdf7; border:1px solid #e2d5ba; border-radius:14px;
+            padding:22px 24px; box-shadow:0 10px 30px rgba(90,64,20,.10); }
+  .sample h2 { font-family:Helvetica, Arial, sans-serif; font-size:13px;
+               letter-spacing:2px; text-transform:uppercase; color:#9a6a2f;
+               margin:0 0 14px; }
+  .before { color:#8a7d63; font-family:Menlo, Consolas, monospace;
+            font-size:15px; line-height:1.5; margin:0 0 12px; }
+  .after { font-size:19px; line-height:1.55; margin:0; }
+  .cols { display:flex; gap:28px; margin-top:32px; }
+  .cols div { flex:1; }
+  .cols h3 { font-family:Helvetica, Arial, sans-serif; font-size:13px;
+             letter-spacing:2px; text-transform:uppercase; color:#9a6a2f;
+             margin:0 0 8px; }
+  .cols p { font-size:17px; line-height:1.5; margin:0; }
+  .honest { margin-top:32px; font-size:17px; line-height:1.55;
+            border-left:3px solid #c99b4a; padding-left:16px; }
+  svg { display:block; margin-bottom:18px; }
+</style>
+</head>
+<body>
+<main>
+  <svg width="54" height="54" viewBox="0 0 54 54" aria-hidden="true">
+    <rect x="8" y="4" width="34" height="46" rx="4" fill="#fffdf7"
+          stroke="#26221a" stroke-width="2"/>
+    <line x1="16" y1="16" x2="34" y2="16" stroke="#c99b4a" stroke-width="3"/>
+    <line x1="16" y1="24" x2="34" y2="24" stroke="#26221a" stroke-width="2"/>
+    <line x1="16" y1="32" x2="28" y2="32" stroke="#26221a" stroke-width="2"/>
+    <path d="M36 44 L48 32 L52 36 L40 48 L34 50 Z" fill="#c99b4a"
+          stroke="#26221a" stroke-width="2"/>
+  </svg>
+  <p class="kicker">For solo app makers shipping weekly updates</p>
+  <h1>Plain Release Notes</h1>
+  <p class="lede">Your users do not read commits. Send the rough
+     list; get release notes that say what changed for them.</p>
+  <p class="price">$12 per release, up to 30 changes</p>
+
+  <section class="sample">
+    <h2>Example &mdash; invented to show the work</h2>
+    <p class="before">Before: &ldquo;fix sync dup; faster search;
+       tidy small screens&rdquo;</p>
+    <p class="after">After: &ldquo;Fixed: a sync bug that could duplicate
+       your notes is gone. Changed: search is faster, and small screens
+       get a tidier layout.&rdquo;</p>
+  </section>
+
+  <section class="cols">
+    <div>
+      <h3>You give</h3>
+      <p>Your commit list or changelog draft, in plain text.
+         No repository access.</p>
+    </div>
+    <div>
+      <h3>You get back</h3>
+      <p>One publish-ready note the same day, grouped as New, Fixed
+         and Changed, in Markdown and plain text.</p>
+    </div>
+  </section>
+
+  <p class="honest">Nothing is invented. An unclear change comes
+     back marked as a question, never guessed.</p>
+</main>
+</body>
+</html>
